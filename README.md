@@ -56,8 +56,6 @@ php artisan test
 La integración con Mercado Pago se prueba con respuestas simuladas (`Http::fake`), sin hacer
 llamadas reales.
 
-GitHub Actions corre los tests y el control de estilo (Pint) en cada push.
-
 ## Ejemplo de uso
 
 ```bash
